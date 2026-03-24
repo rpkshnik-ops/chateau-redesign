@@ -113,7 +113,7 @@ blockquote, q { quotes: none; }
 }
 
 .section {
-  padding: var(--sp-24) 0;
+  padding: var(--sp-20) 0;
 }
 
 .section-sm {
@@ -124,7 +124,7 @@ blockquote, q { quotes: none; }
 .section__header {
   text-align: center;
   max-width: 680px;
-  margin: 0 auto var(--sp-16);
+  margin: 0 auto var(--sp-12);
 }
 
 .section__label {
@@ -1098,7 +1098,7 @@ blockquote, q { quotes: none; }
 
 /* Body below visual */
 .program-card__body {
-  padding: var(--sp-6) var(--sp-6) var(--sp-7);
+  padding: var(--sp-6) var(--sp-6) var(--sp-8);
 }
 
 .program-card__icon {
@@ -1389,7 +1389,7 @@ blockquote, q { quotes: none; }
 
 /* Body below visual */
 .news-card__body {
-  padding: var(--sp-7) var(--sp-6) var(--sp-8);
+  padding: var(--sp-6) var(--sp-6) var(--sp-8);
   display: flex;
   flex-direction: column;
   gap: var(--sp-3);
