@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Château des Fleurs — Spa-салон в Новоуральске</title>
+  <meta name="description" content="Spa-программы для тела и лица, фитнес, аппаратная косметология и медицинские услуги в Новоуральске. Château des Fleurs — место, где вы отдыхаете по-настоящему. Запись: +7 (34370) 6-26-77">
+  <meta property="og:title" content="Château des Fleurs — Spa-салон в Новоуральске">
+  <meta property="og:description" content="Место, где вы отдыхаете по-настоящему. Spa, фитнес и медицина под одной крышей.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#home" class="logo">
+      <span class="logo__name">Château des Fleurs</span>
+      <span class="logo__tagline">spa-салон · Новоуральск</span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Основная навигация">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="#about" class="nav__link">О салоне</a></li>
+        <li class="nav__item nav__item--has-dropdown">
+          <button class="nav__link nav__btn" aria-expanded="false" aria-haspopup="true">
+            Услуги
+            <svg class="nav__chevron" width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+              <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <ul class="nav__dropdown" role="menu">
+            <li role="menuitem"><a href="#services">Spa для тела</a></li>
+            <li role="menuitem"><a href="#services">Уход за лицом</a></li>
+            <li role="menuitem"><a href="#services">Аппаратная косметология</a></li>
+            <li role="menuitem"><a href="#services">Эксклюзивные программы</a></li>
+            <li role="menuitem"><a href="#services">Фитнес и йога</a></li>
+            <li role="menuitem"><a href="#services">Медицинские услуги</a></li>
+          </ul>
+        </li>
+        <li class="nav__item"><a href="#programs" class="nav__link">Программы</a></li>
+        <li class="nav__item"><a href="#news" class="nav__link">Акции</a></li>
+        <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="header__right">
+      <a href="tel:+73437062677" class="header__phone">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M14.5 11.5c0 .3-.1.6-.3.9-.2.3-.5.5-.8.7-.5.3-1 .4-1.6.4-.9 0-1.9-.2-3-.7s-2.2-1.2-3.2-2.2-1.8-2.1-2.3-3.2-.8-2.1-.8-3c0-.6.1-1.1.4-1.6.2-.3.4-.6.7-.8.3-.2.6-.3.9-.3h.3c.1 0 .3.1.4.3l1.6 2.3c.1.2.2.3.2.5 0 .1 0 .2-.1.3l-.5.5c-.1.1-.1.2-.1.3 0 .1.1.2.1.2.3.5.6 1 1.1 1.5s1 .9 1.5 1.2c.1.1.2.1.3.1.1 0 .2 0 .3-.1l.5-.5c.1-.1.2-.1.3-.2.1 0 .2.1.4.2l2.3 1.6c.2.1.3.3.3.5Z" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
+        +7 (34370) 6-26-77
+      </a>
+      <a href="https://dikidi.net" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Записаться</a>
+    </div>
+    <button class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero__bg" aria-hidden="true">
+    <!-- Art Nouveau botanical SVG — roses, leaves, stems -->
+    <svg class="hero__botanical" viewBox="0 0 500 620" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Stems -->
+      <path d="M250 610 C248 540 252 480 250 420 C248 370 250 340 250 300" stroke="white" stroke-width="2.5" stroke-opacity="0.12" stroke-linecap="round"/>
+      <path d="M250 360 C225 340 195 315 165 285 C145 265 128 242 105 215" stroke="white" stroke-width="1.8" stroke-opacity="0.10" stroke-linecap="round"/>
+      <path d="M250 360 C275 340 305 315 335 285 C355 265 372 242 395 215" stroke="white" stroke-width="1.8" stroke-opacity="0.10" stroke-linecap="round"/>
+      <path d="M250 430 C222 415 192 405 168 392" stroke="white" stroke-width="1.2" stroke-opacity="0.08" stroke-linecap="round"/>
+      <path d="M250 430 C278 415 308 405 332 392" stroke="white" stroke-width="1.2" stroke-opacity="0.08" stroke-linecap="round"/>
+      <path d="M250 300 C248 260 250 230 250 195" stroke="white" stroke-width="1.5" stroke-opacity="0.10" stroke-linecap="round"/>
+
+      <!-- ── CENTRAL ROSE (full bloom) at (250, 160) ── -->
+      <g transform="translate(250,160)">
+        <!-- 8 outer petals -->
+        <g transform="rotate(0)">  <path d="M0,0 C16,-22 22,-50 0,-72 C-22,-50 -16,-22 0,0Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.7" stroke-opacity="0.16"/></g>
+        <g transform="rotate(45)"> <path d="M0,0 C16,-22 22,-50 0,-72 C-22,-50 -16,-22 0,0Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.7" stroke-opacity="0.16"/></g>
+        <g transform="rotate(90)"> <path d="M0,0 C16,-22 22,-50 0,-72 C-22,-50 -16,-22 0,0Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.7" stroke-opacity="0.16"/></g>
+        <g transform="rotate(135)"><path d="M0,0 C16,-22 22,-50 0,-72 C-22,-50 -16,-22 0,0Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.7" stroke-opacity="0.16"/></g>
+        <g transform="rotate(180)"><path d="M0,0 C16,-22 22,-50 0,-72 C-22,-50 -16,-22 0,0Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.7" stroke-opacity="0.16"/></g>
+        <g transform="rotate(225)"><path d="M0,0 C16,-22 22,-50 0,-72 C-22,-50 -16,-22 0,0Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.7" stroke-opacity="0.16"/></g>
+        <g transform="rotate(270)"><path d="M0,0 C16,-22 22,-50 0,-72 C-22,-50 -16,-22 0,0Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.7" stroke-opacity="0.16"/></g>
+        <g transform="rotate(315)"><path d="M0,0 C16,-22 22,-50 0,-72 C-22,-50 -16,-22 0,0Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.7" stroke-opacity="0.16"/></g>
+        <!-- 8 inner petals -->
+        <g transform="rotate(22.5)"> <path d="M0,0 C10,-14 14,-32 0,-46 C-14,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.07" stroke="white" stroke-width="0.5" stroke-opacity="0.18"/></g>
+        <g transform="rotate(67.5)"> <path d="M0,0 C10,-14 14,-32 0,-46 C-14,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.07" stroke="white" stroke-width="0.5" stroke-opacity="0.18"/></g>
+        <g transform="rotate(112.5)"><path d="M0,0 C10,-14 14,-32 0,-46 C-14,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.07" stroke="white" stroke-width="0.5" stroke-opacity="0.18"/></g>
+        <g transform="rotate(157.5)"><path d="M0,0 C10,-14 14,-32 0,-46 C-14,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.07" stroke="white" stroke-width="0.5" stroke-opacity="0.18"/></g>
+        <g transform="rotate(202.5)"><path d="M0,0 C10,-14 14,-32 0,-46 C-14,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.07" stroke="white" stroke-width="0.5" stroke-opacity="0.18"/></g>
+        <g transform="rotate(247.5)"><path d="M0,0 C10,-14 14,-32 0,-46 C-14,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.07" stroke="white" stroke-width="0.5" stroke-opacity="0.18"/></g>
+        <g transform="rotate(292.5)"><path d="M0,0 C10,-14 14,-32 0,-46 C-14,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.07" stroke="white" stroke-width="0.5" stroke-opacity="0.18"/></g>
+        <g transform="rotate(337.5)"><path d="M0,0 C10,-14 14,-32 0,-46 C-14,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.07" stroke="white" stroke-width="0.5" stroke-opacity="0.18"/></g>
+        <!-- Center rings -->
+        <circle r="22" stroke="white" stroke-width="1.2" stroke-opacity="0.18" fill="none"/>
+        <circle r="12" stroke="white" stroke-width="0.8" stroke-opacity="0.15" fill="white" fill-opacity="0.06"/>
+        <circle r="5"  fill="white" fill-opacity="0.14"/>
+        <!-- Stamen dots -->
+        <circle cx="0"  cy="-16" r="1.8" fill="white" fill-opacity="0.18"/>
+        <circle cx="11" cy="-11" r="1.8" fill="white" fill-opacity="0.18"/>
+        <circle cx="16" cy="0"   r="1.8" fill="white" fill-opacity="0.18"/>
+        <circle cx="11" cy="11"  r="1.8" fill="white" fill-opacity="0.18"/>
+        <circle cx="0"  cy="16"  r="1.8" fill="white" fill-opacity="0.18"/>
+        <circle cx="-11" cy="11" r="1.8" fill="white" fill-opacity="0.18"/>
+        <circle cx="-16" cy="0"  r="1.8" fill="white" fill-opacity="0.18"/>
+        <circle cx="-11" cy="-11" r="1.8" fill="white" fill-opacity="0.18"/>
+        <!-- Outer ornament ring -->
+        <circle r="78" stroke="white" stroke-width="0.6" stroke-opacity="0.08" stroke-dasharray="4 6" fill="none"/>
+        <!-- Ornament dots on outer ring -->
+        <circle cx="0"   cy="-78" r="2.5" fill="white" fill-opacity="0.12"/>
+        <circle cx="55"  cy="-55" r="2.5" fill="white" fill-opacity="0.12"/>
+        <circle cx="78"  cy="0"   r="2.5" fill="white" fill-opacity="0.12"/>
+        <circle cx="55"  cy="55"  r="2.5" fill="white" fill-opacity="0.12"/>
+        <circle cx="0"   cy="78"  r="2.5" fill="white" fill-opacity="0.12"/>
+        <circle cx="-55" cy="55"  r="2.5" fill="white" fill-opacity="0.12"/>
+        <circle cx="-78" cy="0"   r="2.5" fill="white" fill-opacity="0.12"/>
+        <circle cx="-55" cy="-55" r="2.5" fill="white" fill-opacity="0.12"/>
+      </g>
+
+      <!-- ── ROSE LEFT at (105, 215) ── -->
+      <g transform="translate(105,215)">
+        <g transform="rotate(0)">  <path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(60)"> <path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(120)"><path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(180)"><path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(240)"><path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(300)"><path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <circle r="14" stroke="white" stroke-width="0.8" stroke-opacity="0.14" fill="none"/>
+        <circle r="5"  fill="white" fill-opacity="0.1"/>
+      </g>
+
+      <!-- ── ROSE RIGHT at (395, 215) ── -->
+      <g transform="translate(395,215)">
+        <g transform="rotate(0)">  <path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(60)"> <path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(120)"><path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(180)"><path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(240)"><path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <g transform="rotate(300)"><path d="M0,0 C10,-14 13,-32 0,-46 C-13,-32 -10,-14 0,0Z" fill="white" fill-opacity="0.06" stroke="white" stroke-width="0.6" stroke-opacity="0.14"/></g>
+        <circle r="14" stroke="white" stroke-width="0.8" stroke-opacity="0.14" fill="none"/>
+        <circle r="5"  fill="white" fill-opacity="0.1"/>
+      </g>
+
+      <!-- ── SMALL BUDS ── -->
+      <g transform="translate(168,392)">
+        <g transform="rotate(0)">  <path d="M0,0 C6,-8 8,-18 0,-26 C-8,-18 -6,-8 0,0Z" fill="white" fill-opacity="0.08" stroke="white" stroke-width="0.5" stroke-opacity="0.13"/></g>
+        <g transform="rotate(120)"><path d="M0,0 C6,-8 8,-18 0,-26 C-8,-18 -6,-8 0,0Z" fill="white" fill-opacity="0.08" stroke="white" stroke-width="0.5" stroke-opacity="0.13"/></g>
+        <g transform="rotate(240)"><path d="M0,0 C6,-8 8,-18 0,-26 C-8,-18 -6,-8 0,0Z" fill="white" fill-opacity="0.08" stroke="white" stroke-width="0.5" stroke-opacity="0.13"/></g>
+        <circle r="5" fill="white" fill-opacity="0.1"/>
+      </g>
+      <g transform="translate(332,392)">
+        <g transform="rotate(0)">  <path d="M0,0 C6,-8 8,-18 0,-26 C-8,-18 -6,-8 0,0Z" fill="white" fill-opacity="0.08" stroke="white" stroke-width="0.5" stroke-opacity="0.13"/></g>
+        <g transform="rotate(120)"><path d="M0,0 C6,-8 8,-18 0,-26 C-8,-18 -6,-8 0,0Z" fill="white" fill-opacity="0.08" stroke="white" stroke-width="0.5" stroke-opacity="0.13"/></g>
+        <g transform="rotate(240)"><path d="M0,0 C6,-8 8,-18 0,-26 C-8,-18 -6,-8 0,0Z" fill="white" fill-opacity="0.08" stroke="white" stroke-width="0.5" stroke-opacity="0.13"/></g>
+        <circle r="5" fill="white" fill-opacity="0.1"/>
+      </g>
+
+      <!-- ── LEAVES ── -->
+      <path d="M185 268 C195 248 218 242 225 258 C215 272 196 274 185 268Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.6" stroke-opacity="0.12"/>
+      <path d="M185 268 C195 262 210 265 218 272" stroke="white" stroke-width="0.4" stroke-opacity="0.10"/>
+      <path d="M315 268 C305 248 282 242 275 258 C285 272 304 274 315 268Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.6" stroke-opacity="0.12"/>
+      <path d="M315 268 C305 262 290 265 282 272" stroke="white" stroke-width="0.4" stroke-opacity="0.10"/>
+      <path d="M155 325 C162 308 182 302 188 316 C180 328 162 330 155 325Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.5" stroke-opacity="0.10"/>
+      <path d="M345 325 C338 308 318 302 312 316 C320 328 338 330 345 325Z" fill="white" fill-opacity="0.05" stroke="white" stroke-width="0.5" stroke-opacity="0.10"/>
+
+      <!-- ── DECORATIVE SWIRLS ── -->
+      <path d="M250 80 C250 60 268 48 268 48" stroke="white" stroke-width="1" stroke-opacity="0.09" stroke-linecap="round" fill="none"/>
+      <path d="M250 80 C250 60 232 48 232 48" stroke="white" stroke-width="1" stroke-opacity="0.09" stroke-linecap="round" fill="none"/>
+      <circle cx="268" cy="46" r="3" fill="white" fill-opacity="0.09"/>
+      <circle cx="232" cy="46" r="3" fill="white" fill-opacity="0.09"/>
+      <!-- Large outer ornament ring around central rose -->
+      <circle cx="250" cy="160" r="110" stroke="white" stroke-width="0.5" stroke-opacity="0.06" stroke-dasharray="2 8" fill="none"/>
+    </svg>
+  </div>
+
+  <div class="container hero__inner">
+    <div class="hero__content reveal">
+      <p class="hero__eyebrow">Spa-салон в Новоуральске &ensp;·&ensp; Работаем с 2014 года</p>
+      <h1 class="hero__title">
+        Место, где вы<br>
+        отдыхаете<br>
+        <em>по-настоящему</em>
+      </h1>
+      <p class="hero__subtitle">
+        Spa-программы для тела и лица, фитнес, аппаратная косметология и медицинские процедуры — всё под одной крышей
+      </p>
+      <div class="hero__ctas">
+        <a href="https://dikidi.net" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">Записаться на процедуру</a>
+        <a href="#services" class="btn btn--ghost btn--lg">
+          Смотреть услуги
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <p class="hero__note">
+        <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 1L8.5 5H13L9.5 7.5L11 12L7 9.5L3 12L4.5 7.5L1 5H5.5L7 1Z" stroke="rgba(255,255,255,0.5)" stroke-width="1" stroke-linejoin="round"/></svg>
+        Запись бесплатна&ensp;·&ensp;Без предоплаты&ensp;·&ensp;Отменить можно в любой момент
+      </p>
+    </div>
+  </div>
+  <a href="#stats" class="hero__scroll" aria-label="Прокрутить вниз">
+    <svg width="22" height="36" viewBox="0 0 22 36" fill="none" aria-hidden="true">
+      <rect x="1.5" y="1.5" width="19" height="33" rx="9.5" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+      <ellipse cx="11" cy="10" rx="2.5" ry="4" fill="rgba(255,255,255,0.45)" class="scroll-dot"/>
+    </svg>
+  </a>
+</section>
+
+<!-- ===== STATS ===== -->
+<section class="stats" id="stats">
+  <div class="container">
+    <div class="stats__grid">
+      <div class="stats__item reveal">
+        <div class="stats__value"><span class="stats__num" data-target="12">0</span><span class="stats__unit">лет</span></div>
+        <p class="stats__label">работаем в Новоуральске</p>
+      </div>
+      <div class="stats__item reveal" style="--delay:.1s">
+        <div class="stats__value"><span class="stats__num" data-target="30">0</span><span class="stats__unit">+</span></div>
+        <p class="stats__label">программ и процедур</p>
+      </div>
+      <div class="stats__item reveal" style="--delay:.2s">
+        <div class="stats__value"><span class="stats__num" data-target="3">0</span><span class="stats__unit">&thinsp;в 1</span></div>
+        <p class="stats__label">spa, фитнес и медицина</p>
+      </div>
+      <div class="stats__item reveal" style="--delay:.3s">
+        <div class="stats__icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M14 2C9.6 2 6 5.6 6 10C6 16.6 14 26 14 26C14 26 22 16.6 22 10C22 5.6 18.4 2 14 2ZM14 13C12.3 13 11 11.7 11 10C11 8.3 12.3 7 14 7C15.7 7 17 8.3 17 10C17 11.7 15.7 13 14 13Z" fill="currentColor"/></svg>
+        </div>
+        <p class="stats__label">г. Новоуральск,<br>ул. Ленина, 136</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section__header reveal">
+      <p class="section__label">Наши услуги</p>
+      <h2 class="section__title">Всё для вашей красоты<br>и восстановления</h2>
+      <p class="section__subtitle">Выберите программу, которая подходит именно вам, или запишитесь на консультацию — поможем определиться</p>
+    </div>
+    <div class="services__grid">
+
+      <article class="service-card reveal" style="--delay:0s">
+        <div class="service-card__visual svc-body">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+            <path d="M26 8C26 8 12 18 12 30C12 38.8 18.3 46 26 46C33.7 46 40 38.8 40 30C40 18 26 8 26 8Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.12"/>
+            <path d="M19 28C19 28 21.5 33 26 33C30.5 33 33 28 33 28" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M26 16V26" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="service-card__body">
+          <h3 class="service-card__title">Spa для тела</h3>
+          <p class="service-card__desc">Массажи, обёртывания, уходы. Снимают усталость, расслабляют и помогают восстановиться.</p>
+          <a href="#contacts" class="service-card__cta">Записаться <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal" style="--delay:.08s">
+        <div class="service-card__visual svc-face">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+            <circle cx="26" cy="20" r="9" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.1"/>
+            <path d="M16 36C16 36 13 39 13 42H39C39 39 36 36 36 36" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M20 32C20 32 22.5 34.5 26 34.5C29.5 34.5 32 32 32 32" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="service-card__body">
+          <h3 class="service-card__title">Уход за лицом</h3>
+          <p class="service-card__desc">Чистки, маски, лифтинг и ревитализация. Здоровый цвет кожи без салонного конвейера.</p>
+          <a href="#contacts" class="service-card__cta">Записаться <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal" style="--delay:.16s">
+        <div class="service-card__visual svc-device">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+            <rect x="10" y="14" width="32" height="24" rx="3" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.1"/>
+            <path d="M18 14V10M34 14V10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="26" cy="26" r="5" stroke="white" stroke-width="1.5"/>
+            <path d="M12 20H40" stroke="white" stroke-width="1" stroke-linecap="round" stroke-opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="service-card__body">
+          <h3 class="service-card__title">Аппаратная косметология</h3>
+          <p class="service-card__desc">Современные методы без операций: коррекция, омоложение, улучшение тонуса и структуры кожи.</p>
+          <a href="#contacts" class="service-card__cta">Записаться <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card service-card--featured reveal" style="--delay:.24s">
+        <span class="service-card__badge">Популярно</span>
+        <div class="service-card__visual svc-exclusive">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+            <path d="M26 6L30 18H43L33 25.5L37 38L26 30.5L15 38L19 25.5L9 18H22L26 6Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.12"/>
+          </svg>
+        </div>
+        <div class="service-card__body">
+          <h3 class="service-card__title">Эксклюзивные программы</h3>
+          <p class="service-card__desc">Авторские spa-ритуалы для полного восстановления. Настоящий подарок для тела и души.</p>
+          <a href="#contacts" class="service-card__cta">Записаться <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal" style="--delay:.32s">
+        <div class="service-card__visual svc-fitness">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+            <path d="M26 8C22 8 15 13 15 21C15 28.8 19.9 35 26 35C32.1 35 37 28.8 37 21C37 13 30 8 26 8Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.1"/>
+            <path d="M26 35V42M20 42H32" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M21 19C21 19 23 22 26 22C29 22 31 19 31 19" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="service-card__body">
+          <h3 class="service-card__title">Фитнес и йога</h3>
+          <p class="service-card__desc">Функциональные тренировки, хатха-йога и флай-фит с профессиональными тренерами.</p>
+          <a href="#contacts" class="service-card__cta">Записаться <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal" style="--delay:.4s">
+        <div class="service-card__visual svc-medical">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+            <circle cx="26" cy="26" r="18" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.1"/>
+            <path d="M26 16V36M16 26H36" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="service-card__body">
+          <h3 class="service-card__title">Медицинские услуги</h3>
+          <p class="service-card__desc">Квалифицированная медицинская помощь и оздоровительные методики, включая уникальные автопробиотики.</p>
+          <a href="#contacts" class="service-card__cta">Записаться <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+    </div>
+    <div class="services__footer reveal">
+      <a href="https://spa.aib.ru" class="btn btn--outline">Все услуги и цены</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section about" id="about">
+  <div class="container about__grid">
+    <div class="about__visual reveal">
+      <div class="about__portrait">
+        <!-- Rich decorative botanical panel -->
+        <div class="about__portrait-bg">
+          <svg class="about__portrait-svg" viewBox="0 0 320 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Frame -->
+            <rect x="16" y="16" width="288" height="388" rx="4" stroke="#6B2D3E" stroke-width="0.8" stroke-opacity="0.3"/>
+            <rect x="28" y="28" width="264" height="364" rx="3" stroke="#6B2D3E" stroke-width="0.4" stroke-opacity="0.18"/>
+            <!-- Main stem -->
+            <path d="M160 400 C160 360 158 310 160 260" stroke="#6B2D3E" stroke-width="2" stroke-opacity="0.5" stroke-linecap="round"/>
+            <!-- Branches -->
+            <path d="M160 260 C140 240 112 220 90 196" stroke="#6B2D3E" stroke-width="1.5" stroke-opacity="0.4" stroke-linecap="round"/>
+            <path d="M160 260 C180 240 208 220 230 196" stroke="#6B2D3E" stroke-width="1.5" stroke-opacity="0.4" stroke-linecap="round"/>
+            <path d="M160 320 C138 308 116 300 100 294" stroke="#6B2D3E" stroke-width="1" stroke-opacity="0.3" stroke-linecap="round"/>
+            <path d="M160 320 C182 308 204 300 220 294" stroke="#6B2D3E" stroke-width="1" stroke-opacity="0.3" stroke-linecap="round"/>
+            <!-- Central rose at (160,140) -->
+            <g transform="translate(160,140)">
+              <g transform="rotate(0)">  <path d="M0,0 C13,-17 17,-38 0,-55 C-17,-38 -13,-17 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.5"/></g>
+              <g transform="rotate(45)"> <path d="M0,0 C13,-17 17,-38 0,-55 C-17,-38 -13,-17 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.5"/></g>
+              <g transform="rotate(90)"> <path d="M0,0 C13,-17 17,-38 0,-55 C-17,-38 -13,-17 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.5"/></g>
+              <g transform="rotate(135)"><path d="M0,0 C13,-17 17,-38 0,-55 C-17,-38 -13,-17 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.5"/></g>
+              <g transform="rotate(180)"><path d="M0,0 C13,-17 17,-38 0,-55 C-17,-38 -13,-17 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.5"/></g>
+              <g transform="rotate(225)"><path d="M0,0 C13,-17 17,-38 0,-55 C-17,-38 -13,-17 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.5"/></g>
+              <g transform="rotate(270)"><path d="M0,0 C13,-17 17,-38 0,-55 C-17,-38 -13,-17 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.5"/></g>
+              <g transform="rotate(315)"><path d="M0,0 C13,-17 17,-38 0,-55 C-17,-38 -13,-17 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.5"/></g>
+              <g transform="rotate(22.5)"> <path d="M0,0 C8,-11 11,-25 0,-36 C-11,-25 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.12" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.4"/></g>
+              <g transform="rotate(67.5)"> <path d="M0,0 C8,-11 11,-25 0,-36 C-11,-25 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.12" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.4"/></g>
+              <g transform="rotate(112.5)"><path d="M0,0 C8,-11 11,-25 0,-36 C-11,-25 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.12" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.4"/></g>
+              <g transform="rotate(157.5)"><path d="M0,0 C8,-11 11,-25 0,-36 C-11,-25 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.12" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.4"/></g>
+              <g transform="rotate(202.5)"><path d="M0,0 C8,-11 11,-25 0,-36 C-11,-25 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.12" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.4"/></g>
+              <g transform="rotate(247.5)"><path d="M0,0 C8,-11 11,-25 0,-36 C-11,-25 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.12" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.4"/></g>
+              <g transform="rotate(292.5)"><path d="M0,0 C8,-11 11,-25 0,-36 C-11,-25 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.12" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.4"/></g>
+              <g transform="rotate(337.5)"><path d="M0,0 C8,-11 11,-25 0,-36 C-11,-25 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.12" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.4"/></g>
+              <circle r="20" stroke="#6B2D3E" stroke-width="1" stroke-opacity="0.35" fill="none"/>
+              <circle r="9"  stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.3" fill="#6B2D3E" fill-opacity="0.12"/>
+              <circle r="4"  fill="#6B2D3E" fill-opacity="0.3"/>
+              <circle r="60" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.12" stroke-dasharray="3 7" fill="none"/>
+            </g>
+            <!-- Side roses -->
+            <g transform="translate(90,196)">
+              <g transform="rotate(0)">  <path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(60)"> <path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(120)"><path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(180)"><path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(240)"><path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(300)"><path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <circle r="11" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.3" fill="none"/>
+              <circle r="4"  fill="#6B2D3E" fill-opacity="0.22"/>
+            </g>
+            <g transform="translate(230,196)">
+              <g transform="rotate(0)">  <path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(60)"> <path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(120)"><path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(180)"><path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(240)"><path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <g transform="rotate(300)"><path d="M0,0 C8,-11 10,-24 0,-34 C-10,-24 -8,-11 0,0Z" fill="#6B2D3E" fill-opacity="0.14" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.4"/></g>
+              <circle r="11" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.3" fill="none"/>
+              <circle r="4"  fill="#6B2D3E" fill-opacity="0.22"/>
+            </g>
+            <!-- Leaves -->
+            <path d="M128 232 C136 215 155 210 160 224 C152 238 133 240 128 232Z" fill="#6B2D3E" fill-opacity="0.08" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.3"/>
+            <path d="M192 232 C184 215 165 210 160 224 C168 238 187 240 192 232Z" fill="#6B2D3E" fill-opacity="0.08" stroke="#6B2D3E" stroke-width="0.6" stroke-opacity="0.3"/>
+            <!-- Small buds -->
+            <g transform="translate(100,294)">
+              <g transform="rotate(0)">  <path d="M0,0 C5,-7 6,-15 0,-22 C-6,-15 -5,-7 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.35"/></g>
+              <g transform="rotate(120)"><path d="M0,0 C5,-7 6,-15 0,-22 C-6,-15 -5,-7 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.35"/></g>
+              <g transform="rotate(240)"><path d="M0,0 C5,-7 6,-15 0,-22 C-6,-15 -5,-7 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.35"/></g>
+              <circle r="4" fill="#6B2D3E" fill-opacity="0.2"/>
+            </g>
+            <g transform="translate(220,294)">
+              <g transform="rotate(0)">  <path d="M0,0 C5,-7 6,-15 0,-22 C-6,-15 -5,-7 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.35"/></g>
+              <g transform="rotate(120)"><path d="M0,0 C5,-7 6,-15 0,-22 C-6,-15 -5,-7 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.35"/></g>
+              <g transform="rotate(240)"><path d="M0,0 C5,-7 6,-15 0,-22 C-6,-15 -5,-7 0,0Z" fill="#6B2D3E" fill-opacity="0.15" stroke="#6B2D3E" stroke-width="0.5" stroke-opacity="0.35"/></g>
+              <circle r="4" fill="#6B2D3E" fill-opacity="0.2"/>
+            </g>
+            <!-- Top / bottom ornaments -->
+            <path d="M110 40 L160 58 L210 40" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.2" fill="none"/>
+            <path d="M110 380 L160 362 L210 380" stroke="#6B2D3E" stroke-width="0.7" stroke-opacity="0.2" fill="none"/>
+            <circle cx="160" cy="60" r="4" fill="#6B2D3E" fill-opacity="0.18"/>
+            <circle cx="160" cy="360" r="4" fill="#6B2D3E" fill-opacity="0.18"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="about__content reveal">
+      <p class="section__label">О нас</p>
+      <h2 class="about__title">Château des Fleurs —<br><em>ваш замок спокойствия</em></h2>
+      <blockquote class="about__quote">«У каждого должно быть место,<br>где можно по-настоящему выдохнуть»</blockquote>
+      <p class="about__text">Château des Fleurs — это не просто spa-салон. Это место, где думают о вашем комфорте. Где можно замедлиться, почувствовать себя собой и уйти другим человеком.</p>
+      <p class="about__text">Мы работаем с 2014 года и входим в группу компаний «АиБ». За это время к нам приходят снова и снова — не потому что мы самые дешёвые, а потому что мы знаем своё дело и любим его.</p>
+      <div class="about__facts">
+        <div class="about__fact"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2L10.5 6.5H15.5L11.5 9.5L13 14L9 11L5 14L6.5 9.5L2.5 6.5H7.5L9 2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><div><strong>Тайская натуральная косметика</strong><span>только природные ингредиенты</span></div></div>
+        <div class="about__fact"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2L10.5 6.5H15.5L11.5 9.5L13 14L9 11L5 14L6.5 9.5L2.5 6.5H7.5L9 2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><div><strong>Медицинское образование</strong><span>у каждого spa-мастера</span></div></div>
+        <div class="about__fact"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2L10.5 6.5H15.5L11.5 9.5L13 14L9 11L5 14L6.5 9.5L2.5 6.5H7.5L9 2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><div><strong>Группа компаний «АиБ»</strong><span>надёжность с 2014 года</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ATMOSPHERE (visual gallery) ===== -->
+<section class="atmosphere" id="atmosphere">
+  <div class="container">
+    <div class="section__header reveal">
+      <p class="section__label">Наша атмосфера</p>
+      <h2 class="section__title">Место, которое<br>чувствуется иначе</h2>
+    </div>
+    <div class="atm__grid reveal">
+
+      <div class="atm-cell atm-cell--large atm-cell--dark">
+        <div class="atm-cell__pattern" aria-hidden="true">
+          <svg viewBox="0 0 280 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(140,160)">
+              <g transform="rotate(0)">  <path d="M0,0 C18,-24 24,-54 0,-78 C-24,-54 -18,-24 0,0Z" fill="white" fill-opacity="0.04" stroke="white" stroke-width="0.7" stroke-opacity="0.12"/></g>
+              <g transform="rotate(45)"> <path d="M0,0 C18,-24 24,-54 0,-78 C-24,-54 -18,-24 0,0Z" fill="white" fill-opacity="0.04" stroke="white" stroke-width="0.7" stroke-opacity="0.12"/></g>
+              <g transform="rotate(90)"> <path d="M0,0 C18,-24 24,-54 0,-78 C-24,-54 -18,-24 0,0Z" fill="white" fill-opacity="0.04" stroke="white" stroke-width="0.7" stroke-opacity="0.12"/></g>
+              <g transform="rotate(135)"><path d="M0,0 C18,-24 24,-54 0,-78 C-24,-54 -18,-24 0,0Z" fill="white" fill-opacity="0.04" stroke="white" stroke-width="0.7" stroke-opacity="0.12"/></g>
+              <g transform="rotate(180)"><path d="M0,0 C18,-24 24,-54 0,-78 C-24,-54 -18,-24 0,0Z" fill="white" fill-opacity="0.04" stroke="white" stroke-width="0.7" stroke-opacity="0.12"/></g>
+              <g transform="rotate(225)"><path d="M0,0 C18,-24 24,-54 0,-78 C-24,-54 -18,-24 0,0Z" fill="white" fill-opacity="0.04" stroke="white" stroke-width="0.7" stroke-opacity="0.12"/></g>
+              <g transform="rotate(270)"><path d="M0,0 C18,-24 24,-54 0,-78 C-24,-54 -18,-24 0,0Z" fill="white" fill-opacity="0.04" stroke="white" stroke-width="0.7" stroke-opacity="0.12"/></g>
+              <g transform="rotate(315)"><path d="M0,0 C18,-24 24,-54 0,-78 C-24,-54 -18,-24 0,0Z" fill="white" fill-opacity="0.04" stroke="white" stroke-width="0.7" stroke-opacity="0.12"/></g>
+              <circle r="28" stroke="white" stroke-width="1" stroke-opacity="0.15" fill="none"/>
+              <circle r="10" fill="white" fill-opacity="0.08"/>
+              <circle r="100" stroke="white" stroke-width="0.5" stroke-opacity="0.06" stroke-dasharray="3 9" fill="none"/>
+            </g>
+          </svg>
+        </div>
+        <div class="atm-cell__text">
+          <span class="atm-cell__label">Атмосфера покоя</span>
+          <p class="atm-cell__sub">Каждая деталь создаёт ощущение уюта и заботы</p>
+        </div>
+      </div>
+
+      <div class="atm-cell atm-cell--rose">
+        <div class="atm-cell__text atm-cell__text--dark">
+          <span class="atm-cell__label">Spa-ритуалы</span>
+          <p class="atm-cell__sub">Авторские программы для тела и лица</p>
+        </div>
+      </div>
+
+      <div class="atm-cell atm-cell--gold">
+        <div class="atm-cell__text atm-cell__text--dark">
+          <span class="atm-cell__label">Тайская косметика</span>
+          <p class="atm-cell__sub">Только натуральные ингредиенты</p>
+        </div>
+      </div>
+
+      <div class="atm-cell atm-cell--green">
+        <div class="atm-cell__text">
+          <span class="atm-cell__label">Фитнес и йога</span>
+          <p class="atm-cell__sub">Движение, которое восстанавливает</p>
+        </div>
+      </div>
+
+      <div class="atm-cell atm-cell--plum">
+        <div class="atm-cell__text">
+          <span class="atm-cell__label">Аромашатёр</span>
+          <p class="atm-cell__sub">Уникальный формат</p>
+        </div>
+      </div>
+
+      <div class="atm-cell atm-cell--warm">
+        <div class="atm-cell__text atm-cell__text--dark">
+          <span class="atm-cell__label">Подарочные сертификаты</span>
+          <p class="atm-cell__sub">Лучший подарок тем, кто заслуживает</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="section why" id="why">
+  <div class="container">
+    <div class="section__header reveal">
+      <p class="section__label">Наши принципы</p>
+      <h2 class="section__title">Почему выбирают<br>Château des Fleurs</h2>
+    </div>
+    <div class="why__grid">
+      <div class="why-card reveal" style="--delay:0s">
+        <div class="why-card__icon"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M13 2L15 8H22L16.5 11.5L19 18L13 14L7 18L9.5 11.5L4 8H11L13 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+        <h3 class="why-card__title">Мастера с медицинским образованием</h3>
+        <p class="why-card__text">Все spa-специалисты имеют медицинское образование и профессиональную сертификацию по массажу. Это стандарт нашего салона, а не исключение.</p>
+      </div>
+      <div class="why-card reveal" style="--delay:.1s">
+        <div class="why-card__icon"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M13 3C13 3 5 8 5 15C5 19.4 8.6 23 13 23C17.4 23 21 19.4 21 15C21 8 13 3 13 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 14C10 14 11.2 16.5 13 16.5C14.8 16.5 16 14 16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <h3 class="why-card__title">Натуральная тайская косметика</h3>
+        <p class="why-card__text">Работаем с ведущими тайскими производителями на основе натуральных ингредиентов. Без химии, которая даёт лишь краткосрочный эффект.</p>
+      </div>
+      <div class="why-card reveal" style="--delay:.2s">
+        <div class="why-card__icon"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="15" y="3" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="15" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="15" y="15" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/></svg></div>
+        <h3 class="why-card__title">Всё в одном месте</h3>
+        <p class="why-card__text">Spa, фитнес, медицина и косметика — не нужно ехать по разным точкам города. Комплексный подход к красоте и здоровью под одной крышей.</p>
+      </div>
+      <div class="why-card reveal" style="--delay:.3s">
+        <div class="why-card__icon"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M13 4C13 4 4 8 4 15.5C4 19.1 7.1 22 11 22H15C18.9 22 22 19.1 22 15.5C22 8 13 4 13 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 14C9 14 10.5 17 13 17C15.5 17 17 14 17 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <h3 class="why-card__title">Живая атмосфера</h3>
+        <p class="why-card__text">Здесь знают вас по имени и помнят ваши предпочтения. Не конвейер, не шаблонный салон — место с характером и настоящим вниманием.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROGRAMS ===== -->
+<section class="section programs" id="programs">
+  <div class="container">
+    <div class="section__header reveal">
+      <p class="section__label">Особые форматы</p>
+      <h2 class="section__title">Специальные программы</h2>
+      <p class="section__subtitle">То, что не найдёте в обычном салоне</p>
+    </div>
+    <div class="programs__grid">
+
+      <div class="program-card reveal" style="--delay:0s">
+        <div class="program-card__visual prog-duo">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 40C24 40 6 29 6 18C6 12.5 10.5 8 16 8C19.4 8 22.4 9.7 24.3 12.3C24.6 12.7 23.4 12.7 23.7 12.3C25.6 9.7 28.6 8 32 8C37.5 8 42 12.5 42 18C42 29 24 40 24 40Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.15"/>
+          </svg>
+        </div>
+        <div class="program-card__body">
+          <h3 class="program-card__title">Программы для двоих</h3>
+          <p class="program-card__desc">Совместные spa-ритуалы для пар или подруг. Идеально для особого случая или просто для приятного совместного вечера.</p>
+          <a href="#contacts" class="program-card__link">Узнать подробнее</a>
+        </div>
+      </div>
+
+      <div class="program-card reveal" style="--delay:.1s">
+        <div class="program-card__visual prog-bath">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 7C24 7 11 16 11 27C11 33.6 16.9 39 24 39C31.1 39 37 33.6 37 27C37 16 24 7 24 7Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.12"/>
+            <path d="M18 32C18 32 20.2 36 24 36C27.8 36 30 32 30 32" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M15 22C18 19 21 22 24 19C27 16 30 19 33 16" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="program-card__body">
+          <h3 class="program-card__title">Банное SPA</h3>
+          <p class="program-card__desc">Традиции банной культуры в сочетании с современными spa-процедурами. Глубокое очищение, прогрев и полное расслабление.</p>
+          <a href="#contacts" class="program-card__link">Узнать подробнее</a>
+        </div>
+      </div>
+
+      <div class="program-card program-card--featured reveal" style="--delay:.2s">
+        <span class="program-card__badge">Уникально</span>
+        <div class="program-card__visual prog-aroma">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 10C18 10 9 19 9 26C9 33.2 15.8 39 24 39C32.2 39 39 33.2 39 26C39 19 30 10 24 10Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.12"/>
+            <path d="M18 25C18 25 20.5 30 24 30C27.5 30 30 25 30 25" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M24 10V6M19 11L17 7M29 11L31 7" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="program-card__body">
+          <h3 class="program-card__title">Аромашатёр</h3>
+          <p class="program-card__desc">Уникальный формат отдыха в ароматическом пространстве с натуральными эфирными маслами. Снимает стресс, восстанавливает нервную систему.</p>
+          <a href="#contacts" class="program-card__link">Узнать подробнее</a>
+        </div>
+      </div>
+
+      <div class="program-card reveal" style="--delay:.3s">
+        <div class="program-card__visual prog-gift">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <rect x="10" y="20" width="28" height="22" rx="2" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.12"/>
+            <path d="M24 20V10C24 7.8 22.2 6 20 6H19C16.8 6 15 7.8 15 10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M24 20V10C24 7.8 25.8 6 28 6H29C31.2 6 33 7.8 33 10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M8 20H40" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M24 20V42" stroke="white" stroke-width="1" stroke-opacity="0.5"/>
+            <path d="M18 30L22 34L31 25" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="program-card__body">
+          <h3 class="program-card__title">Подарочный сертификат</h3>
+          <p class="program-card__desc">Лучший подарок тем, кто заслуживает отдыха. Любой номинал, любая программа. Оформляем быстро.</p>
+          <a href="#contacts" class="program-card__link">Купить сертификат</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section class="section team" id="team">
+  <div class="container">
+    <div class="section__header reveal">
+      <p class="section__label">Наши специалисты</p>
+      <h2 class="section__title">Люди, которым<br>можно доверять</h2>
+    </div>
+    <div class="team__grid">
+      <div class="team-card reveal" style="--delay:0s">
+        <div class="team-card__avatar team-card__avatar--spa">СМ</div>
+        <div class="team-card__body">
+          <h3 class="team-card__name">Spa-мастера</h3>
+          <p class="team-card__role">Тело · Лицо · Аппаратная косметология</p>
+          <p class="team-card__desc">Медицинское образование и профессиональная сертификация по массажу. Работают с тайской косметикой на натуральных ингредиентах.</p>
+        </div>
+      </div>
+      <div class="team-card reveal" style="--delay:.12s">
+        <div class="team-card__avatar team-card__avatar--t">Т</div>
+        <div class="team-card__body">
+          <h3 class="team-card__name">Татьяна</h3>
+          <p class="team-card__role">Фитнес-тренер</p>
+          <p class="team-card__desc">Специализация: функциональные тренировки и хатха-йога. Помогает найти баланс между нагрузкой и восстановлением.</p>
+        </div>
+      </div>
+      <div class="team-card reveal" style="--delay:.24s">
+        <div class="team-card__avatar team-card__avatar--e">Е</div>
+        <div class="team-card__body">
+          <h3 class="team-card__name">Евгения</h3>
+          <p class="team-card__role">Фитнес-тренер</p>
+          <p class="team-card__desc">Специализация: флай-фит и стретчинг. Занятия в гамаках для тех, кто хочет двигаться иначе и почувствовать тело по-новому.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section__header reveal">
+      <p class="section__label">Отзывы гостей</p>
+      <h2 class="section__title">Что говорят<br>те, кто уже был</h2>
+    </div>
+    <div class="reviews__grid">
+      <article class="review-card reveal" style="--delay:0s">
+        <div class="review-card__stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote class="review-card__text">«Наконец нашла место, куда хочется возвращаться. Прошла программу по уходу за лицом — результат заметен сразу. Мастера профессиональные, атмосфера спокойная, никакой спешки.»</blockquote>
+        <footer class="review-card__author">
+          <div class="review-card__avatar" aria-hidden="true">А</div>
+          <div><strong class="review-card__name">Анна</strong><span class="review-card__meta">Уход за лицом</span></div>
+        </footer>
+      </article>
+      <article class="review-card reveal" style="--delay:.12s">
+        <div class="review-card__stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote class="review-card__text">«Взяла сертификат на день рождения маме — она была в полном восторге. Говорит, что это лучший подарок за последние годы. Обязательно вернёмся уже вместе.»</blockquote>
+        <footer class="review-card__author">
+          <div class="review-card__avatar" aria-hidden="true">Е</div>
+          <div><strong class="review-card__name">Екатерина</strong><span class="review-card__meta">Подарочный сертификат</span></div>
+        </footer>
+      </article>
+      <article class="review-card reveal" style="--delay:.24s">
+        <div class="review-card__stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote class="review-card__text">«Хожу уже второй год на йогу к Татьяне. Занятия дают настоящий результат, и атмосфера в зале особенная — совсем не как в обычном фитнес-клубе. Приходишь уставшей, уходишь живой.»</blockquote>
+        <footer class="review-card__author">
+          <div class="review-card__avatar" aria-hidden="true">М</div>
+          <div><strong class="review-card__name">Марина</strong><span class="review-card__meta">Хатха-йога</span></div>
+        </footer>
+      </article>
+    </div>
+    <div class="reviews__footer reveal">
+      <a href="https://vk.com/chateau_des_fleurs" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Все отзывы ВКонтакте</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWS ===== -->
+<section class="section news" id="news">
+  <div class="container">
+    <div class="section__header reveal">
+      <p class="section__label">Актуально</p>
+      <h2 class="section__title">Акции и новости</h2>
+    </div>
+    <div class="news__grid">
+      <article class="news-card reveal" style="--delay:0s">
+        <div class="news-card__visual news-spring">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <path d="M22 6C22 6 10 15 10 24C10 30.6 15.4 36 22 36C28.6 36 34 30.6 34 24C34 15 22 6 22 6Z" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.15"/>
+            <path d="M16 23C16 23 18.5 28 22 28C25.5 28 28 23 28 23" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M22 36V40M17 40H27" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="news-card__body">
+          <time class="news-card__date" datetime="2026-03-17">17 марта 2026</time>
+          <h3 class="news-card__title">Витаминный SPA-ритуал</h3>
+          <p class="news-card__desc">Весенняя программа для восстановления после зимы. Насыщение кожи витаминами и глубокое увлажнение.</p>
+          <a href="https://spa.aib.ru/news" class="news-card__link">Читать <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="news-card reveal" style="--delay:.1s">
+        <div class="news-card__visual news-renewal">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <circle cx="22" cy="22" r="14" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.1"/>
+            <path d="M22 10C28.6 10 34 15.4 34 22" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="M30 8L34 12L38 8" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 16V22L26 26" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="news-card__body">
+          <time class="news-card__date" datetime="2026-02-16">16 февраля 2026</time>
+          <h3 class="news-card__title">Весеннее обновление</h3>
+          <p class="news-card__desc">Комплексная программа обновления: детокс для тела, обновление кожи лица и заряд энергии на весь сезон.</p>
+          <a href="https://spa.aib.ru/news" class="news-card__link">Читать <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="news-card reveal" style="--delay:.2s">
+        <div class="news-card__visual news-hot">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <path d="M22 6C22 6 12 14 12 24C12 30.6 16.5 36 22 36C27.5 36 32 30.6 32 24C32 14 22 6 22 6Z" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.15"/>
+            <path d="M17 24C17 24 19 28 22 28C25 28 27 24 27 24" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M16 18C18 16 20 18 22 16C24 14 26 16 28 14" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="news-card__body">
+          <time class="news-card__date" datetime="2026-01-23">23 января 2026</time>
+          <h3 class="news-card__title">Горячий февраль</h3>
+          <p class="news-card__desc">Согревающие процедуры и специальные предложения на банное SPA для холодного сезона.</p>
+          <a href="https://spa.aib.ru/news" class="news-card__link">Читать <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+    <div class="news__footer reveal">
+      <a href="https://spa.aib.ru/news" class="btn btn--outline">Все акции и новости</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING STEPS ===== -->
+<section class="section booking" id="booking">
+  <div class="container">
+    <div class="section__header reveal">
+      <p class="section__label">Просто и без лишних шагов</p>
+      <h2 class="section__title">Как записаться</h2>
+    </div>
+    <div class="steps__grid">
+      <div class="step reveal" style="--delay:0s">
+        <div class="step__num">01</div>
+        <div class="step__icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><rect x="4" y="4" width="22" height="22" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M9 10H21M9 15H18M9 20H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <h3 class="step__title">Выберите услугу</h3>
+        <p class="step__desc">Посмотрите каталог программ или позвоните — поможем подобрать процедуру под ваш запрос.</p>
+      </div>
+      <div class="step__arrow" aria-hidden="true"><svg width="32" height="16" viewBox="0 0 32 16" fill="none"><path d="M0 8H30M24 2L30 8L24 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="step reveal" style="--delay:.15s">
+        <div class="step__num">02</div>
+        <div class="step__icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><rect x="4" y="6" width="22" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M4 12H26" stroke="currentColor" stroke-width="1.5"/><path d="M10 4V8M20 4V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="9" y="17" width="4" height="4" rx="1" fill="currentColor" fill-opacity="0.5"/><rect x="17" y="17" width="4" height="4" rx="1" fill="currentColor" fill-opacity="0.3"/></svg></div>
+        <h3 class="step__title">Запишитесь</h3>
+        <p class="step__desc">Онлайн или по телефону <a href="tel:+73437062677" class="step__tel">+7 (34370) 6-26-77</a>. Предоплата не нужна.</p>
+      </div>
+      <div class="step__arrow" aria-hidden="true"><svg width="32" height="16" viewBox="0 0 32 16" fill="none"><path d="M0 8H30M24 2L30 8L24 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="step reveal" style="--delay:.3s">
+        <div class="step__num">03</div>
+        <div class="step__icon"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><circle cx="15" cy="15" r="11" stroke="currentColor" stroke-width="1.5"/><path d="M9 15L13 19L21 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 class="step__title">Приходите</h3>
+        <p class="step__desc">Мы вас ждём и подготовимся заранее. Берите только себя — всё необходимое есть в салоне.</p>
+      </div>
+    </div>
+    <div class="booking__cta reveal">
+      <a href="https://dikidi.net" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">Записаться онлайн</a>
+      <a href="tel:+73437062677" class="btn btn--outline btn--lg">Позвонить</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq" id="faq">
+  <div class="container faq__wrap">
+    <div class="faq__header reveal">
+      <p class="section__label">Вопросы и ответы</p>
+      <h2 class="section__title">Часто спрашивают</h2>
+    </div>
+    <div class="faq__list reveal">
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Нужно ли что-то приносить с собой?<svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="faq__a" hidden><p>Нет. Всё необходимое для процедур есть в салоне. Возьмите только себя и хорошее настроение.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Как долго длится процедура?<svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="faq__a" hidden><p>От 30 минут (короткий сеанс-знакомство) до нескольких часов (полные spa-программы). Точное время указано в описании каждой услуги — мы всегда предупредим заранее.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Я первый раз в spa — с чего начать?<svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="faq__a" hidden><p>У нас есть специальные «короткие сеансы знакомства» — они созданы именно для первого визита. Мастер расскажет о процедурах и поможет выбрать то, что подойдёт лично вам.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Есть ли программы для двоих?<svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="faq__a" hidden><p>Да. Мы проводим совместные spa-ритуалы для пар или подруг. Отличный формат для особого случая или просто для приятного совместного времени.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Нужна ли предоплата? Можно ли отменить запись?<svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="faq__a" hidden><p>Предоплата не требуется. Отменить или перенести запись можно в любой момент — позвоните по телефону <a href="tel:+73437062677">+7 (34370) 6-26-77</a> или отмените через сервис онлайн-записи.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACTS ===== -->
+<section class="section contacts" id="contacts">
+  <div class="container contacts__grid">
+    <div class="contacts__info reveal">
+      <p class="section__label">Мы здесь</p>
+      <h2 class="contacts__title">Контакты</h2>
+      <ul class="contacts__list">
+        <li class="contact-row"><div class="contact-row__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 1.5C6.96 1.5 4.5 3.96 4.5 7C4.5 11.38 10 18.5 10 18.5C10 18.5 15.5 11.38 15.5 7C15.5 3.96 13.04 1.5 10 1.5ZM10 9C8.9 9 8 8.1 8 7C8 5.9 8.9 5 10 5C11.1 5 12 5.9 12 7C12 8.1 11.1 9 10 9Z" fill="currentColor"/></svg></div><div><strong>Адрес</strong><span>г. Новоуральск, ул. Ленина, 136</span></div></li>
+        <li class="contact-row"><div class="contact-row__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M17 13.5C17 13.9 16.9 14.3 16.7 14.7C16.5 15.1 16.2 15.4 15.9 15.6C15.4 15.9 14.9 16.1 14.3 16.1C13.4 16.1 12.4 15.9 11.3 15.4C10.2 14.9 9.1 14.2 8.1 13.2C7.1 12.2 6.3 11.1 5.8 10C5.3 8.9 5 7.9 5 6.9C5 6.3 5.1 5.8 5.4 5.3C5.6 4.8 5.9 4.4 6.3 4.2C6.7 3.9 7.2 3.8 7.7 3.8C7.9 3.8 8.1 3.9 8.3 4L10.3 6.9C10.5 7.2 10.6 7.4 10.6 7.6C10.6 7.8 10.5 8 10.4 8.2L9.7 8.9C9.6 9 9.6 9.1 9.6 9.2C9.6 9.4 9.7 9.5 9.8 9.6C10.1 10.1 10.5 10.6 11 11.1C11.5 11.6 12 12 12.5 12.3C12.6 12.4 12.8 12.4 12.9 12.4C13 12.4 13.1 12.4 13.2 12.3L13.9 11.6C14.1 11.4 14.3 11.3 14.5 11.3C14.7 11.3 14.9 11.4 15.1 11.5L18 13.5C18.1 13.7 17 13.4 17 13.5Z" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></div><div><strong>Телефон</strong><span><a href="tel:+73437062677">+7 (34370) 6-26-77</a></span></div></li>
+        <li class="contact-row"><div class="contact-row__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.3"/><path d="M10 5.5V11L13.5 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><strong>Режим работы</strong><span>Пн–Пт: 9:00–20:00</span><span>Сб–Вс: 10:00–19:00</span></div></li>
+        <li class="contact-row"><div class="contact-row__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 1.5C5.3 1.5 1.5 5.3 1.5 10C1.5 14.7 5.3 18.5 10 18.5C14.7 18.5 18.5 14.7 18.5 10C18.5 5.3 14.7 1.5 10 1.5ZM13.5 10.5H11V13.5H9.5V10.5H7V9.5H9.5V7H11V9.5H13.5V10.5Z" fill="currentColor" fill-opacity="0.65"/></svg></div><div><strong>ВКонтакте</strong><span><a href="https://vk.com/chateau_des_fleurs" target="_blank" rel="noopener noreferrer">vk.com/chateau_des_fleurs</a></span></div></li>
+      </ul>
+      <div class="contacts__ctas">
+        <a href="https://dikidi.net" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться онлайн</a>
+        <a href="tel:+73437062677" class="btn btn--outline">Позвонить</a>
+      </div>
+    </div>
+    <div class="contacts__map reveal">
+      <div class="contacts__map-box">
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?text=%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20136&z=16&l=map"
+          width="100%" height="100%"
+          frameborder="0" allowfullscreen="true"
+          title="Карта: Château des Fleurs, г. Новоуральск, ул. Ленина, 136"
+          style="border:0; border-radius: 12px;">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#home" class="logo logo--light">
+        <span class="logo__name">Château des Fleurs</span>
+        <span class="logo__tagline">spa-салон · Новоуральск</span>
+      </a>
+      <p class="footer__desc">Место, где вы отдыхаете по-настоящему.<br>Работаем с 2014 года.</p>
+      <a href="https://vk.com/chateau_des_fleurs" target="_blank" rel="noopener noreferrer" class="footer__vk" aria-label="ВКонтакте">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 0C4.48 0 0 4.48 0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0ZM14.8 11.2C14.8 11.2 15.9 12.3 16.2 12.8C16.2 12.8 16.6 13.4 15.6 13.4H13.8C13.2 13.4 12.8 12.9 12.8 12.9C12.4 12.5 12.1 12 11.7 11.8C11.3 11.6 11.1 11.7 11.1 12.1V12.9C11.1 13.3 10.9 13.4 9.8 13.4C8 13.4 6.2 12.4 5 10.5C3.3 8 2.8 6.1 2.8 6.1C2.7 5.7 3 5.5 3.4 5.5H5.2C5.6 5.5 5.8 5.7 5.9 6C6.2 6.9 6.8 7.9 7.4 8.7C8.4 10.1 9 10.4 9.2 10.3C9.5 10.1 9.4 8.9 9.2 8.3C9 6.8 8.3 6.6 8.3 6.3C8.2 6.1 8.5 5.8 8.9 5.8H11.5C11.9 5.8 12 6 12 6.4V9.6C12 9.9 12.2 10 12.4 10C12.7 10 13 9.7 13.7 9C14.7 7.8 15.4 6.4 15.4 6.4C15.5 6 15.8 5.8 16.2 5.8H18C18.5 5.8 18.7 6 18.5 6.4C18.4 6.9 17.5 8.3 16.6 9.4C15.8 10.4 15.6 10.6 15.6 10.9C15.6 11.1 15.8 11.4 14.8 11.2Z"/></svg>
+        ВКонтакте
+      </a>
+    </div>
+    <nav class="footer__nav" aria-label="Навигация футера">
+      <div class="footer__nav-col">
+        <p class="footer__nav-title">Услуги</p>
+        <ul>
+          <li><a href="#services">Spa для тела</a></li>
+          <li><a href="#services">Уход за лицом</a></li>
+          <li><a href="#services">Аппаратная косметология</a></li>
+          <li><a href="#services">Эксклюзивные программы</a></li>
+          <li><a href="#services">Фитнес и йога</a></li>
+          <li><a href="#services">Медицинские услуги</a></li>
+        </ul>
+      </div>
+      <div class="footer__nav-col">
+        <p class="footer__nav-title">Программы</p>
+        <ul>
+          <li><a href="#programs">Для двоих</a></li>
+          <li><a href="#programs">Банное SPA</a></li>
+          <li><a href="#programs">Аромашатёр</a></li>
+          <li><a href="#programs">Подарочный сертификат</a></li>
+        </ul>
+        <p class="footer__nav-title" style="margin-top:20px">О салоне</p>
+        <ul>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#faq">Вопросы и ответы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="footer__contact">
+      <p class="footer__nav-title">Контакты</p>
+      <p><a href="tel:+73437062677">+7 (34370) 6-26-77</a></p>
+      <p>г. Новоуральск, ул. Ленина, 136</p>
+      <p class="footer__hours">Пн–Пт: 9:00–20:00<br>Сб–Вс: 10:00–19:00</p>
+      <a href="https://dikidi.net" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Записаться</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>© 2014–2026 Château des Fleurs. Группа компаний «АиБ»</p>
+      <a href="https://spa.aib.ru" class="footer__url">spa.aib.ru</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Наверх" hidden>
+  <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 11L9 6L14 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
