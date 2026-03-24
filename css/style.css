@@ -427,6 +427,35 @@ blockquote, q { quotes: none; }
   overflow: hidden;
 }
 
+/* Hero photo — atmospheric image on the right, behind the botanical SVG */
+.hero__photo-wrap {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 55%;
+  overflow: hidden;
+}
+
+.hero__photo-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right,  var(--b900) 0%,  transparent 45%),
+    linear-gradient(to top,    rgba(30,10,16,0.6) 0%, transparent 40%),
+    linear-gradient(to bottom, rgba(30,10,16,0.3) 0%, transparent 30%);
+}
+
+.hero__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  opacity: 0.55;
+}
+
 .hero__botanical {
   position: absolute;
   right: -60px;
@@ -434,6 +463,7 @@ blockquote, q { quotes: none; }
   transform: translateY(-50%);
   width: min(520px, 50vw);
   height: auto;
+  z-index: 1;
 }
 
 .hero__inner {
@@ -601,29 +631,38 @@ blockquote, q { quotes: none; }
   border-color: var(--b200);
 }
 
-/* Visual gradient header area */
+/* Visual gradient/photo header area */
 .service-card__visual {
   width: 100%;
-  height: 140px;
+  height: 160px;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
   overflow: hidden;
-  transition: filter var(--t);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
 }
 
 .service-card:hover .service-card__visual {
-  filter: brightness(1.08);
+  transform: scale(1.03);
 }
 
-/* Per-service gradient colors */
-.svc-body      { background: linear-gradient(135deg, #3A1622 0%, #6B2D3E 60%, #8F4059 100%); }
-.svc-face      { background: linear-gradient(135deg, #5E3040 0%, #9B5B6E 60%, #C48090 100%); }
-.svc-device    { background: linear-gradient(135deg, #2C2040 0%, #6B4080 60%, #9B6AAA 100%); }
-.svc-exclusive { background: linear-gradient(135deg, #3A2800 0%, #8B6020 60%, #C9A96E 100%); }
-.svc-fitness   { background: linear-gradient(135deg, #1A3020 0%, #3A6040 60%, #5A8A5E 100%); }
-.svc-medical   { background: linear-gradient(135deg, #1A2A3E 0%, #2D4A70 60%, #4A6E99 100%); }
+/* SVG icon sits above photo */
+.service-card__visual > svg {
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.3));
+}
+
+/* Per-service: color fallback + photo overlay class applied via inline style */
+.svc-body      { background-color: #6B2D3E; }
+.svc-face      { background-color: #9B5B6E; }
+.svc-device    { background-color: #6B4080; }
+.svc-exclusive { background-color: #8B6020; }
+.svc-fitness   { background-color: #3A6040; }
+.svc-medical   { background-color: #2D4A70; }
 
 /* Body below the visual */
 .service-card__body {
@@ -722,29 +761,57 @@ blockquote, q { quotes: none; }
 
 .about__frame svg { width: 100%; height: auto; }
 
-/* Portrait illustration area */
+/* Portrait photo area */
 .about__portrait {
   width: 100%;
-  max-width: 320px;
+  max-width: 340px;
   position: relative;
+}
+
+/* Decorative offset shadow frame */
+.about__portrait::before {
+  content: '';
+  position: absolute;
+  inset: -12px -12px 12px 12px;
+  border: 1.5px solid var(--b200);
+  border-radius: calc(var(--r-lg) + 4px);
+  opacity: 0.5;
+  pointer-events: none;
 }
 
 .about__portrait-bg {
   width: 100%;
   border-radius: var(--r-lg);
   overflow: hidden;
-  background: linear-gradient(160deg, var(--b800) 0%, var(--b700) 50%, var(--b900) 100%);
-  aspect-ratio: 320 / 420;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background-color: var(--b800);
+  aspect-ratio: 340 / 430;
   box-shadow: var(--sh-lg);
+  position: relative;
 }
 
-.about__portrait-svg {
-  width: 90%;
-  height: auto;
-  opacity: 0.85;
+.about__portrait-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.about__portrait:hover .about__portrait-photo {
+  transform: scale(1.03);
+}
+
+/* Subtle bottom gradient on the photo for seamless blending */
+.about__portrait-bg::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 30%;
+  background: linear-gradient(to top, rgba(250,245,246,0.2), transparent);
+  pointer-events: none;
 }
 
 .about__title {
@@ -899,13 +966,19 @@ blockquote, q { quotes: none; }
   align-items: flex-end;
 }
 
-/* Color themes */
-.atm-cell--dark  { background: linear-gradient(160deg, var(--b900) 0%, var(--b800) 60%, var(--b700) 100%); }
-.atm-cell--rose  { background: linear-gradient(135deg, #7D3549 0%, #C48090 100%); }
-.atm-cell--gold  { background: linear-gradient(135deg, #5E3A00 0%, #C9A96E 100%); }
-.atm-cell--green { background: linear-gradient(135deg, #1A3020 0%, #4A7A52 100%); }
-.atm-cell--plum  { background: linear-gradient(135deg, #3A1060 0%, #8B50B0 100%); }
-.atm-cell--warm  { background: linear-gradient(135deg, #5E3010 0%, #C4845A 100%); }
+/* Color themes — photo layered via inline style; these are fallback colors */
+.atm-cell--dark  { background-color: var(--b800); }
+.atm-cell--rose  { background-color: #7D3549; }
+.atm-cell--gold  { background-color: #7A5820; }
+.atm-cell--green { background-color: #2A5030; }
+.atm-cell--plum  { background-color: #4A1878; }
+.atm-cell--warm  { background-color: #7A4020; }
+
+/* Photo support — each cell receives background-image via inline style */
+.atm-cell {
+  background-size: cover;
+  background-position: center;
+}
 
 /* Botanical overlay pattern in the large cell */
 .atm-cell__pattern {
@@ -996,24 +1069,32 @@ blockquote, q { quotes: none; }
   border-radius: 20px;
 }
 
-/* Visual gradient header */
+/* Visual gradient/photo header */
 .program-card__visual {
   width: 100%;
-  height: 120px;
+  height: 140px;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
   overflow: hidden;
-  transition: filter var(--t);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
 }
 
-.program-card:hover .program-card__visual { filter: brightness(1.08); }
+.program-card:hover .program-card__visual { transform: scale(1.04); }
 
-.prog-duo   { background: linear-gradient(135deg, #5E2840 0%, #9B4E6A 60%, #C47898 100%); }
-.prog-bath  { background: linear-gradient(135deg, #3A2000 0%, #7A5020 60%, #C09060 100%); }
-.prog-aroma { background: linear-gradient(135deg, #3A1060 0%, #7040A0 60%, #9B68C0 100%); }
-.prog-gift  { background: linear-gradient(135deg, #3A1622 0%, #6B2D3E 60%, #C9A96E 100%); }
+.program-card__visual > svg {
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.3));
+}
+
+.prog-duo   { background-color: #9B4E6A; }
+.prog-bath  { background-color: #7A5020; }
+.prog-aroma { background-color: #7040A0; }
+.prog-gift  { background-color: #6B2D3E; }
 
 /* Body below visual */
 .program-card__body {
@@ -1080,36 +1161,72 @@ blockquote, q { quotes: none; }
 
 .team-card {
   display: flex;
-  gap: var(--sp-5);
-  align-items: flex-start;
-  padding: var(--sp-8);
+  flex-direction: column;
+  gap: 0;
+  align-items: stretch;
+  padding: 0;
+  overflow: hidden;
   background: var(--cream);
   border: 1px solid var(--border-lt);
   border-radius: var(--r-md);
-  transition: box-shadow var(--t);
+  transition: box-shadow var(--t), transform var(--t);
 }
 
 .team-card:hover {
   box-shadow: var(--sh-md);
+  transform: translateY(-3px);
+}
+
+/* Photo-header visual area */
+.team-card__visual {
+  height: 180px;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--b800);
+  background-size: cover;
+  background-position: center top;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-card__visual {
+  transform: scale(1.03);
+}
+
+/* Dark overlay over the photo */
+.team-card__visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 10, 16, 0.45);
+}
+
+.team-card__body {
+  padding: var(--sp-5) var(--sp-6) var(--sp-6);
 }
 
 .team-card__avatar {
-  width: 56px;
-  height: 56px;
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: var(--font-serif);
-  font-size: 1.1rem;
+  font-size: 1.3rem;
   font-weight: 700;
   color: var(--white);
-  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  border: 2.5px solid rgba(255,255,255,0.5);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
   background: var(--b700);
 }
 
-.team-card__avatar--t  { background: linear-gradient(135deg, var(--b600), var(--b800)); }
-.team-card__avatar--e  { background: linear-gradient(135deg, #8B5D3E, #5E3A20); }
+.team-card__avatar--t   { background: linear-gradient(135deg, var(--b600), var(--b800)); }
+.team-card__avatar--e   { background: linear-gradient(135deg, #8B5D3E, #5E3A20); }
 .team-card__avatar--spa { background: linear-gradient(135deg, var(--b700), var(--b900)); }
 
 .team-card__name {
@@ -1243,24 +1360,32 @@ blockquote, q { quotes: none; }
   border-color: var(--b200);
 }
 
-/* Visual gradient header */
+/* Visual gradient/photo header */
 .news-card__visual {
   width: 100%;
-  height: 120px;
+  height: 140px;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
   overflow: hidden;
-  transition: filter var(--t);
+  background-size: cover;
+  background-position: center;
   flex-shrink: 0;
+  transition: transform 0.5s ease;
 }
 
-.news-card:hover .news-card__visual { filter: brightness(1.08); }
+.news-card:hover .news-card__visual { transform: scale(1.04); }
 
-.news-spring  { background: linear-gradient(135deg, #2A4A20 0%, #5A8A48 60%, #88C07A 100%); }
-.news-renewal { background: linear-gradient(135deg, #3A1622 0%, #6B2D3E 60%, #9B5A6A 100%); }
-.news-hot     { background: linear-gradient(135deg, #5E2800 0%, #A04A10 60%, #D08040 100%); }
+.news-card__visual > svg {
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.3));
+}
+
+.news-spring  { background-color: #5A8A48; }
+.news-renewal { background-color: #6B2D3E; }
+.news-hot     { background-color: #A04A10; }
 
 /* Body below visual */
 .news-card__body {
@@ -1832,7 +1957,8 @@ blockquote, q { quotes: none; }
   .about__visual { display: none; }
   .why__grid { grid-template-columns: repeat(2, 1fr); }
   .programs__grid { grid-template-columns: repeat(2, 1fr); }
-  .team__grid { grid-template-columns: 1fr; }
+  .team__grid { grid-template-columns: 1fr 1fr; }
+  .team-card__visual { height: 160px; }
   .reviews__grid { grid-template-columns: 1fr; }
   .news__grid { grid-template-columns: repeat(2, 1fr); }
   .stats__grid { grid-template-columns: repeat(2, 1fr); gap: var(--sp-8) var(--sp-6); }
@@ -1884,6 +2010,12 @@ blockquote, q { quotes: none; }
   .programs__grid { grid-template-columns: 1fr; }
   .news__grid { grid-template-columns: 1fr; }
   .stats__grid { grid-template-columns: repeat(2, 1fr); }
+  .team__grid { grid-template-columns: 1fr; }
+  .hero__photo-wrap { width: 100%; opacity: 0.35; }
+  .hero__photo-wrap::after {
+    background: linear-gradient(to top, var(--b900) 0%, rgba(30,10,16,0.7) 50%, transparent 100%),
+                linear-gradient(to right, var(--b900) 0%, transparent 60%);
+  }
 
   /* Atmosphere on mobile: single column */
   .atm__grid {

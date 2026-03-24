@@ -64,6 +64,14 @@
 <!-- ===== HERO ===== -->
 <section class="hero" id="home">
   <div class="hero__bg" aria-hidden="true">
+    <!-- Atmospheric spa photo — right half, behind botanical -->
+    <div class="hero__photo-wrap">
+      <img class="hero__photo"
+           src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1200&q=80"
+           alt=""
+           width="1200" height="800"
+           fetchpriority="high">
+    </div>
     <!-- Art Nouveau botanical SVG — roses, leaves, stems -->
     <svg class="hero__botanical" viewBox="0 0 500 620" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <!-- Stems -->
@@ -245,7 +253,7 @@
     <div class="services__grid">
 
       <article class="service-card reveal" style="--delay:0s">
-        <div class="service-card__visual svc-body">
+        <div class="service-card__visual svc-body" style="background-image:linear-gradient(rgba(30,10,16,.45),rgba(107,45,62,.55)),url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80')">
           <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
             <path d="M26 8C26 8 12 18 12 30C12 38.8 18.3 46 26 46C33.7 46 40 38.8 40 30C40 18 26 8 26 8Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.12"/>
             <path d="M19 28C19 28 21.5 33 26 33C30.5 33 33 28 33 28" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
@@ -260,7 +268,7 @@
       </article>
 
       <article class="service-card reveal" style="--delay:.08s">
-        <div class="service-card__visual svc-face">
+        <div class="service-card__visual svc-face" style="background-image:linear-gradient(rgba(40,10,20,.40),rgba(155,91,110,.50)),url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80')">
           <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
             <circle cx="26" cy="20" r="9" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.1"/>
             <path d="M16 36C16 36 13 39 13 42H39C39 39 36 36 36 36" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -275,7 +283,7 @@
       </article>
 
       <article class="service-card reveal" style="--delay:.16s">
-        <div class="service-card__visual svc-device">
+        <div class="service-card__visual svc-device" style="background-image:linear-gradient(rgba(20,10,30,.45),rgba(107,64,128,.50)),url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80')">
           <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
             <rect x="10" y="14" width="32" height="24" rx="3" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.1"/>
             <path d="M18 14V10M34 14V10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
@@ -292,7 +300,7 @@
 
       <article class="service-card service-card--featured reveal" style="--delay:.24s">
         <span class="service-card__badge">Популярно</span>
-        <div class="service-card__visual svc-exclusive">
+        <div class="service-card__visual svc-exclusive" style="background-image:linear-gradient(rgba(30,18,0,.45),rgba(139,96,32,.50)),url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80')">
           <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
             <path d="M26 6L30 18H43L33 25.5L37 38L26 30.5L15 38L19 25.5L9 18H22L26 6Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.12"/>
           </svg>
@@ -305,7 +313,7 @@
       </article>
 
       <article class="service-card reveal" style="--delay:.32s">
-        <div class="service-card__visual svc-fitness">
+        <div class="service-card__visual svc-fitness" style="background-image:linear-gradient(rgba(10,22,12,.45),rgba(58,96,64,.50)),url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80')">
           <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
             <path d="M26 8C22 8 15 13 15 21C15 28.8 19.9 35 26 35C32.1 35 37 28.8 37 21C37 13 30 8 26 8Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.1"/>
             <path d="M26 35V42M20 42H32" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
@@ -320,7 +328,7 @@
       </article>
 
       <article class="service-card reveal" style="--delay:.4s">
-        <div class="service-card__visual svc-medical">
+        <div class="service-card__visual svc-medical" style="background-image:linear-gradient(rgba(10,16,26,.45),rgba(45,74,112,.50)),url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=600&q=80')">
           <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
             <circle cx="26" cy="26" r="18" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.1"/>
             <path d="M26 16V36M16 26H36" stroke="white" stroke-width="2" stroke-linecap="round"/>
@@ -345,9 +353,15 @@
   <div class="container about__grid">
     <div class="about__visual reveal">
       <div class="about__portrait">
-        <!-- Rich decorative botanical panel -->
+        <!-- Atmospheric interior photo -->
         <div class="about__portrait-bg">
-          <svg class="about__portrait-svg" viewBox="0 0 320 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <img class="about__portrait-photo"
+               src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=680&q=82"
+               alt="Уютный интерьер Château des Fleurs — пространство для отдыха и восстановления"
+               width="680" height="860"
+               loading="lazy">
+          <!-- Decorative botanical overlay -->
+          <svg style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0.12" viewBox="0 0 320 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <!-- Frame -->
             <rect x="16" y="16" width="288" height="388" rx="4" stroke="#6B2D3E" stroke-width="0.8" stroke-opacity="0.3"/>
             <rect x="28" y="28" width="264" height="364" rx="3" stroke="#6B2D3E" stroke-width="0.4" stroke-opacity="0.18"/>
@@ -451,7 +465,7 @@
     </div>
     <div class="atm__grid reveal">
 
-      <div class="atm-cell atm-cell--large atm-cell--dark">
+      <div class="atm-cell atm-cell--large atm-cell--dark" style="background-image:linear-gradient(rgba(30,10,16,.65),rgba(58,22,34,.45)),url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=900&q=82')">
         <div class="atm-cell__pattern" aria-hidden="true">
           <svg viewBox="0 0 280 380" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g transform="translate(140,160)">
@@ -475,35 +489,35 @@
         </div>
       </div>
 
-      <div class="atm-cell atm-cell--rose">
+      <div class="atm-cell atm-cell--rose" style="background-image:linear-gradient(rgba(80,20,35,.50),rgba(125,53,73,.40)),url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80')">
         <div class="atm-cell__text atm-cell__text--dark">
           <span class="atm-cell__label">Spa-ритуалы</span>
           <p class="atm-cell__sub">Авторские программы для тела и лица</p>
         </div>
       </div>
 
-      <div class="atm-cell atm-cell--gold">
+      <div class="atm-cell atm-cell--gold" style="background-image:linear-gradient(rgba(40,24,0,.45),rgba(122,88,32,.40)),url('https://images.unsplash.com/photo-1512341698654-25c461424e0e?auto=format&fit=crop&w=600&q=80')">
         <div class="atm-cell__text atm-cell__text--dark">
           <span class="atm-cell__label">Тайская косметика</span>
           <p class="atm-cell__sub">Только натуральные ингредиенты</p>
         </div>
       </div>
 
-      <div class="atm-cell atm-cell--green">
+      <div class="atm-cell atm-cell--green" style="background-image:linear-gradient(rgba(10,24,12,.45),rgba(42,80,48,.40)),url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80&crop=bottom')">
         <div class="atm-cell__text">
           <span class="atm-cell__label">Фитнес и йога</span>
           <p class="atm-cell__sub">Движение, которое восстанавливает</p>
         </div>
       </div>
 
-      <div class="atm-cell atm-cell--plum">
+      <div class="atm-cell atm-cell--plum" style="background-image:linear-gradient(rgba(30,8,50,.50),rgba(74,24,120,.40)),url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80&crop=top')">
         <div class="atm-cell__text">
           <span class="atm-cell__label">Аромашатёр</span>
           <p class="atm-cell__sub">Уникальный формат</p>
         </div>
       </div>
 
-      <div class="atm-cell atm-cell--warm">
+      <div class="atm-cell atm-cell--warm" style="background-image:linear-gradient(rgba(40,18,8,.45),rgba(122,64,32,.40)),url('https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=600&q=80')">
         <div class="atm-cell__text atm-cell__text--dark">
           <span class="atm-cell__label">Подарочные сертификаты</span>
           <p class="atm-cell__sub">Лучший подарок тем, кто заслуживает</p>
@@ -557,7 +571,7 @@
     <div class="programs__grid">
 
       <div class="program-card reveal" style="--delay:0s">
-        <div class="program-card__visual prog-duo">
+        <div class="program-card__visual prog-duo" style="background-image:linear-gradient(rgba(50,12,28,.45),rgba(155,78,106,.50)),url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=500&q=80')">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
             <path d="M24 40C24 40 6 29 6 18C6 12.5 10.5 8 16 8C19.4 8 22.4 9.7 24.3 12.3C24.6 12.7 23.4 12.7 23.7 12.3C25.6 9.7 28.6 8 32 8C37.5 8 42 12.5 42 18C42 29 24 40 24 40Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.15"/>
           </svg>
@@ -570,7 +584,7 @@
       </div>
 
       <div class="program-card reveal" style="--delay:.1s">
-        <div class="program-card__visual prog-bath">
+        <div class="program-card__visual prog-bath" style="background-image:linear-gradient(rgba(30,16,0,.45),rgba(122,80,32,.50)),url('https://images.unsplash.com/photo-1583416750470-965b2707b355?auto=format&fit=crop&w=500&q=80')">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
             <path d="M24 7C24 7 11 16 11 27C11 33.6 16.9 39 24 39C31.1 39 37 33.6 37 27C37 16 24 7 24 7Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.12"/>
             <path d="M18 32C18 32 20.2 36 24 36C27.8 36 30 32 30 32" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
@@ -586,7 +600,7 @@
 
       <div class="program-card program-card--featured reveal" style="--delay:.2s">
         <span class="program-card__badge">Уникально</span>
-        <div class="program-card__visual prog-aroma">
+        <div class="program-card__visual prog-aroma" style="background-image:linear-gradient(rgba(30,8,50,.45),rgba(112,64,160,.50)),url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=500&q=80')">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
             <path d="M24 10C18 10 9 19 9 26C9 33.2 15.8 39 24 39C32.2 39 39 33.2 39 26C39 19 30 10 24 10Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="white" fill-opacity="0.12"/>
             <path d="M18 25C18 25 20.5 30 24 30C27.5 30 30 25 30 25" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
@@ -601,7 +615,7 @@
       </div>
 
       <div class="program-card reveal" style="--delay:.3s">
-        <div class="program-card__visual prog-gift">
+        <div class="program-card__visual prog-gift" style="background-image:linear-gradient(rgba(30,10,16,.40),rgba(107,45,62,.50)),url('https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=500&q=80')">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
             <rect x="10" y="20" width="28" height="22" rx="2" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.12"/>
             <path d="M24 20V10C24 7.8 22.2 6 20 6H19C16.8 6 15 7.8 15 10" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
@@ -631,7 +645,9 @@
     </div>
     <div class="team__grid">
       <div class="team-card reveal" style="--delay:0s">
-        <div class="team-card__avatar team-card__avatar--spa">СМ</div>
+        <div class="team-card__visual" style="background-image:url('https://images.unsplash.com/photo-1512341698654-25c461424e0e?auto=format&fit=crop&w=600&q=80')" aria-hidden="true">
+          <div class="team-card__avatar team-card__avatar--spa" aria-hidden="true">СМ</div>
+        </div>
         <div class="team-card__body">
           <h3 class="team-card__name">Spa-мастера</h3>
           <p class="team-card__role">Тело · Лицо · Аппаратная косметология</p>
@@ -639,18 +655,22 @@
         </div>
       </div>
       <div class="team-card reveal" style="--delay:.12s">
-        <div class="team-card__avatar team-card__avatar--t">Т</div>
+        <div class="team-card__visual" style="background-image:url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80')" aria-hidden="true">
+          <div class="team-card__avatar team-card__avatar--t" aria-hidden="true">Т</div>
+        </div>
         <div class="team-card__body">
           <h3 class="team-card__name">Татьяна</h3>
-          <p class="team-card__role">Фитнес-тренер</p>
+          <p class="team-card__role">Фитнес-тренер · Хатха-йога</p>
           <p class="team-card__desc">Специализация: функциональные тренировки и хатха-йога. Помогает найти баланс между нагрузкой и восстановлением.</p>
         </div>
       </div>
       <div class="team-card reveal" style="--delay:.24s">
-        <div class="team-card__avatar team-card__avatar--e">Е</div>
+        <div class="team-card__visual" style="background-image:url('https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=600&q=80')" aria-hidden="true">
+          <div class="team-card__avatar team-card__avatar--e" aria-hidden="true">Е</div>
+        </div>
         <div class="team-card__body">
           <h3 class="team-card__name">Евгения</h3>
-          <p class="team-card__role">Фитнес-тренер</p>
+          <p class="team-card__role">Фитнес-тренер · Флай-фит</p>
           <p class="team-card__desc">Специализация: флай-фит и стретчинг. Занятия в гамаках для тех, кто хочет двигаться иначе и почувствовать тело по-новому.</p>
         </div>
       </div>
@@ -706,7 +726,7 @@
     </div>
     <div class="news__grid">
       <article class="news-card reveal" style="--delay:0s">
-        <div class="news-card__visual news-spring">
+        <div class="news-card__visual news-spring" style="background-image:linear-gradient(rgba(18,32,10,.40),rgba(90,138,72,.45)),url('https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=500&q=80')">
           <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
             <path d="M22 6C22 6 10 15 10 24C10 30.6 15.4 36 22 36C28.6 36 34 30.6 34 24C34 15 22 6 22 6Z" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.15"/>
             <path d="M16 23C16 23 18.5 28 22 28C25.5 28 28 23 28 23" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
@@ -721,7 +741,7 @@
         </div>
       </article>
       <article class="news-card reveal" style="--delay:.1s">
-        <div class="news-card__visual news-renewal">
+        <div class="news-card__visual news-renewal" style="background-image:linear-gradient(rgba(30,10,16,.40),rgba(107,45,62,.45)),url('https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=500&q=80')">
           <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
             <circle cx="22" cy="22" r="14" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.1"/>
             <path d="M22 10C28.6 10 34 15.4 34 22" stroke="white" stroke-width="2" stroke-linecap="round"/>
@@ -737,7 +757,7 @@
         </div>
       </article>
       <article class="news-card reveal" style="--delay:.2s">
-        <div class="news-card__visual news-hot">
+        <div class="news-card__visual news-hot" style="background-image:linear-gradient(rgba(40,14,0,.45),rgba(160,74,16,.50)),url('https://images.unsplash.com/photo-1583416750470-965b2707b355?auto=format&fit=crop&w=500&q=80')">
           <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
             <path d="M22 6C22 6 12 14 12 24C12 30.6 16.5 36 22 36C27.5 36 32 30.6 32 24C32 14 22 6 22 6Z" stroke="white" stroke-width="1.5" fill="white" fill-opacity="0.15"/>
             <path d="M17 24C17 24 19 28 22 28C25 28 27 24 27 24" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
