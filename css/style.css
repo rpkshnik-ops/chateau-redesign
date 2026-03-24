@@ -433,7 +433,7 @@ blockquote, q { quotes: none; }
   right: 0;
   top: 0;
   bottom: 0;
-  width: 55%;
+  width: 44%;
   overflow: hidden;
 }
 
@@ -474,7 +474,7 @@ blockquote, q { quotes: none; }
 }
 
 .hero__content {
-  max-width: 640px;
+  max-width: clamp(340px, 52%, 560px);
 }
 
 .hero__eyebrow {
